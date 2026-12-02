@@ -1,0 +1,6 @@
+﻿Kind of trap,Where (variants),Wrong coordinates,Refined error
+Deep wrong wells,"Schwefel, D = 10 (LDIW, FPB, forced moves)",7–8 of 10,"1,342–1,737"
+Deep wrong wells,"Rastrigin, D = 10 (LDIW, FPB, forced moves)",6–7 of 10,7.96–19.9
+Second-best well,"Schwefel, D = 10 (APSO)",2.5 of 10,296
+Near miss,"Griewank, Ackley (all with premature runs)","2–5, mostly adjacent wells",0.007–6.94
+Wrong component,"CEC 2022 F9–F12 (mostly components 4, 2, 3, 4)",–,–

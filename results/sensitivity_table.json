@@ -1,0 +1,160 @@
+{
+ "classic": {
+  "n": 1920,
+  "base": {
+   "premature": 443,
+   "active": 782,
+   "other": 70,
+   "right": 625,
+   "changed": 0,
+   "transitions": {},
+   "per_variant": {
+    "FPB": 138,
+    "LDIW": 87,
+    "CLPSO": 0,
+    "APSO": 65,
+    "ForcedMoves": 145,
+    "AMS-PSO": 0,
+    "FAIWPSO": 8,
+    "ELPSO-C": 0
+   },
+   "FPB_vs_LDIW": {
+    "FPB_only": 65,
+    "LDIW_only": 14,
+    "p": 5.194941262584353e-09
+   }
+  },
+  "stricter": {
+   "premature": 358,
+   "active": 905,
+   "other": 32,
+   "right": 625,
+   "changed": 123,
+   "transitions": {
+    "premature->active": 85,
+    "other->active": 38
+   },
+   "per_variant": {
+    "FPB": 130,
+    "LDIW": 83,
+    "CLPSO": 0,
+    "APSO": 0,
+    "ForcedMoves": 138,
+    "AMS-PSO": 0,
+    "FAIWPSO": 7,
+    "ELPSO-C": 0
+   },
+   "FPB_vs_LDIW": {
+    "FPB_only": 59,
+    "LDIW_only": 12,
+    "p": 1.3477668518977772e-08
+   }
+  },
+  "looser": {
+   "premature": 570,
+   "active": 612,
+   "other": 113,
+   "right": 625,
+   "changed": 170,
+   "transitions": {
+    "active->premature": 127,
+    "active->other": 43
+   },
+   "per_variant": {
+    "FPB": 171,
+    "LDIW": 128,
+    "CLPSO": 0,
+    "APSO": 86,
+    "ForcedMoves": 172,
+    "AMS-PSO": 0,
+    "FAIWPSO": 10,
+    "ELPSO-C": 3
+   },
+   "FPB_vs_LDIW": {
+    "FPB_only": 47,
+    "LDIW_only": 4,
+    "p": 2.4163071543625847e-10
+   }
+  }
+ },
+ "cec": {
+  "n": 6720,
+  "base": {
+   "premature": 1091,
+   "active": 3622,
+   "other": 252,
+   "right": 1755,
+   "changed": 0,
+   "transitions": {},
+   "per_variant": {
+    "FPB": 254,
+    "LDIW": 116,
+    "CLPSO": 0,
+    "APSO": 199,
+    "ForcedMoves": 310,
+    "AMS-PSO": 0,
+    "FAIWPSO": 212,
+    "ELPSO-C": 0
+   },
+   "FPB_vs_LDIW": {
+    "FPB_only": 169,
+    "LDIW_only": 31,
+    "p": 3.413490545945216e-24
+   }
+  },
+  "stricter": {
+   "premature": 760,
+   "active": 3993,
+   "other": 212,
+   "right": 1755,
+   "changed": 396,
+   "transitions": {
+    "premature->active": 306,
+    "other->active": 65,
+    "premature->other": 25
+   },
+   "per_variant": {
+    "FPB": 212,
+    "LDIW": 99,
+    "CLPSO": 0,
+    "APSO": 0,
+    "ForcedMoves": 258,
+    "AMS-PSO": 0,
+    "FAIWPSO": 191,
+    "ELPSO-C": 0
+   },
+   "FPB_vs_LDIW": {
+    "FPB_only": 137,
+    "LDIW_only": 24,
+    "p": 2.0172241708363742e-20
+   }
+  },
+  "looser": {
+   "premature": 1479,
+   "active": 3170,
+   "other": 316,
+   "right": 1755,
+   "changed": 496,
+   "transitions": {
+    "active->other": 108,
+    "active->premature": 344,
+    "other->premature": 44
+   },
+   "per_variant": {
+    "FPB": 339,
+    "LDIW": 198,
+    "CLPSO": 0,
+    "APSO": 295,
+    "ForcedMoves": 405,
+    "AMS-PSO": 0,
+    "FAIWPSO": 237,
+    "ELPSO-C": 5
+   },
+   "FPB_vs_LDIW": {
+    "FPB_only": 181,
+    "LDIW_only": 40,
+    "p": 1.2910162315596977e-22
+   }
+  }
+ }
+}

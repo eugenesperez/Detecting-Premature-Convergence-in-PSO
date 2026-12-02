@@ -1,0 +1,1233 @@
+{
+ "d7": {
+  "all": {
+   "FPB": {
+    "premature": 67,
+    "right": 32,
+    "active": 8,
+    "other": 13
+   },
+   "LDIW": {
+    "premature": 34,
+    "right": 44,
+    "active": 36,
+    "other": 6
+   },
+   "CLPSO": {
+    "premature": 0,
+    "right": 104,
+    "active": 16,
+    "other": 0
+   },
+   "APSO": {
+    "premature": 24,
+    "right": 70,
+    "active": 18,
+    "other": 8
+   },
+   "ForcedMoves": {
+    "premature": 73,
+    "right": 31,
+    "active": 6,
+    "other": 10
+   },
+   "AMS-PSO": {
+    "premature": 0,
+    "right": 30,
+    "active": 90,
+    "other": 0
+   },
+   "FAIWPSO": {
+    "premature": 1,
+    "right": 64,
+    "active": 32,
+    "other": 23
+   },
+   "ELPSO-C": {
+    "premature": 0,
+    "right": 32,
+    "active": 87,
+    "other": 1
+   }
+  },
+  "by_function": {
+   "schwefel": {
+    "FPB": {
+     "premature": 28,
+     "right": 0,
+     "active": 2,
+     "other": 0
+    },
+    "LDIW": {
+     "premature": 29,
+     "right": 0,
+     "active": 1,
+     "other": 0
+    },
+    "CLPSO": {
+     "premature": 0,
+     "right": 30,
+     "active": 0,
+     "other": 0
+    },
+    "APSO": {
+     "premature": 15,
+     "right": 13,
+     "active": 2,
+     "other": 0
+    },
+    "ForcedMoves": {
+     "premature": 29,
+     "right": 0,
+     "active": 1,
+     "other": 0
+    },
+    "AMS-PSO": {
+     "premature": 0,
+     "right": 0,
+     "active": 30,
+     "other": 0
+    },
+    "FAIWPSO": {
+     "premature": 0,
+     "right": 29,
+     "active": 0,
+     "other": 1
+    },
+    "ELPSO-C": {
+     "premature": 0,
+     "right": 0,
+     "active": 29,
+     "other": 1
+    }
+   },
+   "rastrigin": {
+    "FPB": {
+     "premature": 24,
+     "right": 2,
+     "active": 1,
+     "other": 3
+    },
+    "LDIW": {
+     "premature": 3,
+     "right": 14,
+     "active": 8,
+     "other": 5
+    },
+    "CLPSO": {
+     "premature": 0,
+     "right": 30,
+     "active": 0,
+     "other": 0
+    },
+    "APSO": {
+     "premature": 0,
+     "right": 27,
+     "active": 0,
+     "other": 3
+    },
+    "ForcedMoves": {
+     "premature": 29,
+     "right": 1,
+     "active": 0,
+     "other": 0
+    },
+    "AMS-PSO": {
+     "premature": 0,
+     "right": 1,
+     "active": 29,
+     "other": 0
+    },
+    "FAIWPSO": {
+     "premature": 1,
+     "right": 5,
+     "active": 2,
+     "other": 22
+    },
+    "ELPSO-C": {
+     "premature": 0,
+     "right": 1,
+     "active": 29,
+     "other": 0
+    }
+   },
+   "ackley": {
+    "FPB": {
+     "premature": 0,
+     "right": 30,
+     "active": 0,
+     "other": 0
+    },
+    "LDIW": {
+     "premature": 0,
+     "right": 30,
+     "active": 0,
+     "other": 0
+    },
+    "CLPSO": {
+     "premature": 0,
+     "right": 30,
+     "active": 0,
+     "other": 0
+    },
+    "APSO": {
+     "premature": 0,
+     "right": 30,
+     "active": 0,
+     "other": 0
+    },
+    "ForcedMoves": {
+     "premature": 0,
+     "right": 30,
+     "active": 0,
+     "other": 0
+    },
+    "AMS-PSO": {
+     "premature": 0,
+     "right": 29,
+     "active": 1,
+     "other": 0
+    },
+    "FAIWPSO": {
+     "premature": 0,
+     "right": 30,
+     "active": 0,
+     "other": 0
+    },
+    "ELPSO-C": {
+     "premature": 0,
+     "right": 30,
+     "active": 0,
+     "other": 0
+    }
+   },
+   "griewank": {
+    "FPB": {
+     "premature": 15,
+     "right": 0,
+     "active": 5,
+     "other": 10
+    },
+    "LDIW": {
+     "premature": 2,
+     "right": 0,
+     "active": 27,
+     "other": 1
+    },
+    "CLPSO": {
+     "premature": 0,
+     "right": 14,
+     "active": 16,
+     "other": 0
+    },
+    "APSO": {
+     "premature": 9,
+     "right": 0,
+     "active": 16,
+     "other": 5
+    },
+    "ForcedMoves": {
+     "premature": 15,
+     "right": 0,
+     "active": 5,
+     "other": 10
+    },
+    "AMS-PSO": {
+     "premature": 0,
+     "right": 0,
+     "active": 30,
+     "other": 0
+    },
+    "FAIWPSO": {
+     "premature": 0,
+     "right": 0,
+     "active": 30,
+     "other": 0
+    },
+    "ELPSO-C": {
+     "premature": 0,
+     "right": 1,
+     "active": 29,
+     "other": 0
+    }
+   }
+  },
+  "d10_20_all": {
+   "FPB": {
+    "premature": 138,
+    "right": 61,
+    "active": 36,
+    "other": 5
+   },
+   "LDIW": {
+    "premature": 87,
+    "right": 64,
+    "active": 85,
+    "other": 4
+   },
+   "CLPSO": {
+    "premature": 0,
+    "right": 132,
+    "active": 108,
+    "other": 0
+   },
+   "APSO": {
+    "premature": 65,
+    "right": 79,
+    "active": 66,
+    "other": 30
+   },
+   "ForcedMoves": {
+    "premature": 145,
+    "right": 58,
+    "active": 31,
+    "other": 6
+   },
+   "AMS-PSO": {
+    "premature": 0,
+    "right": 31,
+    "active": 209,
+    "other": 0
+   },
+   "FAIWPSO": {
+    "premature": 8,
+    "right": 136,
+    "active": 72,
+    "other": 24
+   },
+   "ELPSO-C": {
+    "premature": 0,
+    "right": 64,
+    "active": 175,
+    "other": 1
+   }
+  },
+  "d10": {
+   "FPB": {
+    "premature": 71,
+    "right": 30,
+    "active": 14,
+    "other": 5
+   },
+   "LDIW": {
+    "premature": 53,
+    "right": 30,
+    "active": 33,
+    "other": 4
+   },
+   "CLPSO": {
+    "premature": 0,
+    "right": 111,
+    "active": 9,
+    "other": 0
+   },
+   "APSO": {
+    "premature": 37,
+    "right": 48,
+    "active": 18,
+    "other": 17
+   },
+   "ForcedMoves": {
+    "premature": 75,
+    "right": 30,
+    "active": 9,
+    "other": 6
+   },
+   "AMS-PSO": {
+    "premature": 0,
+    "right": 7,
+    "active": 113,
+    "other": 0
+   },
+   "FAIWPSO": {
+    "premature": 8,
+    "right": 60,
+    "active": 28,
+    "other": 24
+   },
+   "ELPSO-C": {
+    "premature": 0,
+    "right": 30,
+    "active": 90,
+    "other": 0
+   }
+  },
+  "d20": {
+   "FPB": {
+    "premature": 67,
+    "right": 31,
+    "active": 22,
+    "other": 0
+   },
+   "LDIW": {
+    "premature": 34,
+    "right": 34,
+    "active": 52,
+    "other": 0
+   },
+   "CLPSO": {
+    "premature": 0,
+    "right": 21,
+    "active": 99,
+    "other": 0
+   },
+   "APSO": {
+    "premature": 28,
+    "right": 31,
+    "active": 48,
+    "other": 13
+   },
+   "ForcedMoves": {
+    "premature": 70,
+    "right": 28,
+    "active": 22,
+    "other": 0
+   },
+   "AMS-PSO": {
+    "premature": 0,
+    "right": 24,
+    "active": 96,
+    "other": 0
+   },
+   "FAIWPSO": {
+    "premature": 0,
+    "right": 76,
+    "active": 44,
+    "other": 0
+   },
+   "ELPSO-C": {
+    "premature": 0,
+    "right": 34,
+    "active": 85,
+    "other": 1
+   }
+  },
+  "premature_total": 199,
+  "premature_total_d10": 244,
+  "premature_total_d20": 199,
+  "spearman_7_10": 1.0,
+  "spearman_7_20": 0.9617692030835673,
+  "median_refT": {
+   "schwefel": {
+    "FPB": 789.5943426244598,
+    "LDIW": 474.511868213835,
+    "CLPSO": 1.6639205568935722e-09,
+    "APSO": 118.43833461443774,
+    "ForcedMoves": 759.9915522971182,
+    "AMS-PSO": 355.31500384454216,
+    "FAIWPSO": 0.0,
+    "ELPSO-C": 572.4546732388883
+   },
+   "rastrigin": {
+    "FPB": 2.9848771712798694,
+    "LDIW": 0.9949590570932898,
+    "CLPSO": 2.6645352591003757e-14,
+    "APSO": 0.0,
+    "ForcedMoves": 3.482356699826515,
+    "AMS-PSO": 5.969749304740697,
+    "FAIWPSO": 0.9949590570932898,
+    "ELPSO-C": 1.9899181141866151
+   },
+   "ackley": {
+    "FPB": 4.440892098500626e-16,
+    "LDIW": 4.440892098500626e-16,
+    "CLPSO": 1.689790218861731e-08,
+    "APSO": 4.440892098500626e-16,
+    "ForcedMoves": 3.2352476253549867e-10,
+    "AMS-PSO": 1.4482838484042304e-08,
+    "FAIWPSO": 3.4331160136957806e-10,
+    "ELPSO-C": 1.543262095893283e-08
+   },
+   "griewank": {
+    "FPB": 0.040605715376366036,
+    "LDIW": 0.04924219011396158,
+    "CLPSO": 0.007396040334115672,
+    "APSO": 0.0406278181888427,
+    "ForcedMoves": 0.04062535978874554,
+    "AMS-PSO": 0.21062481795125754,
+    "FAIWPSO": 0.05419420211805054,
+    "ELPSO-C": 0.07753552479801218
+   }
+  }
+ },
+ "cec": {
+  "all": {
+   "FPB": {
+    "premature": 254,
+    "right": 126,
+    "active": 243,
+    "other": 97
+   },
+   "LDIW": {
+    "premature": 116,
+    "right": 155,
+    "active": 365,
+    "other": 84
+   },
+   "CLPSO": {
+    "premature": 0,
+    "right": 116,
+    "active": 604,
+    "other": 0
+   },
+   "APSO": {
+    "premature": 199,
+    "right": 124,
+    "active": 362,
+    "other": 35
+   },
+   "ForcedMoves": {
+    "premature": 310,
+    "right": 115,
+    "active": 264,
+    "other": 31
+   },
+   "AMS-PSO": {
+    "premature": 0,
+    "right": 110,
+    "active": 610,
+    "other": 0
+   },
+   "FAIWPSO": {
+    "premature": 212,
+    "right": 184,
+    "active": 319,
+    "other": 5
+   },
+   "ELPSO-C": {
+    "premature": 0,
+    "right": 125,
+    "active": 595,
+    "other": 0
+   }
+  },
+  "without_f9_f12": {
+   "FPB": {
+    "premature": 208,
+    "right": 126,
+    "active": 235,
+    "other": 31
+   },
+   "LDIW": {
+    "premature": 77,
+    "right": 155,
+    "active": 349,
+    "other": 19
+   },
+   "CLPSO": {
+    "premature": 0,
+    "right": 116,
+    "active": 484,
+    "other": 0
+   },
+   "APSO": {
+    "premature": 149,
+    "right": 124,
+    "active": 316,
+    "other": 11
+   },
+   "ForcedMoves": {
+    "premature": 226,
+    "right": 115,
+    "active": 248,
+    "other": 11
+   },
+   "AMS-PSO": {
+    "premature": 0,
+    "right": 110,
+    "active": 490,
+    "other": 0
+   },
+   "FAIWPSO": {
+    "premature": 118,
+    "right": 184,
+    "active": 295,
+    "other": 3
+   },
+   "ELPSO-C": {
+    "premature": 0,
+    "right": 125,
+    "active": 475,
+    "other": 0
+   }
+  },
+  "f9_f12": {
+   "FPB": {
+    "premature": 46,
+    "right": 0,
+    "active": 8,
+    "other": 66
+   },
+   "LDIW": {
+    "premature": 39,
+    "right": 0,
+    "active": 16,
+    "other": 65
+   },
+   "CLPSO": {
+    "premature": 0,
+    "right": 0,
+    "active": 120,
+    "other": 0
+   },
+   "APSO": {
+    "premature": 50,
+    "right": 0,
+    "active": 46,
+    "other": 24
+   },
+   "ForcedMoves": {
+    "premature": 84,
+    "right": 0,
+    "active": 16,
+    "other": 20
+   },
+   "AMS-PSO": {
+    "premature": 0,
+    "right": 0,
+    "active": 120,
+    "other": 0
+   },
+   "FAIWPSO": {
+    "premature": 94,
+    "right": 0,
+    "active": 24,
+    "other": 2
+   },
+   "ELPSO-C": {
+    "premature": 0,
+    "right": 0,
+    "active": 120,
+    "other": 0
+   }
+  },
+  "floor": {
+   "cec22_f9|10": 229.2843827084871,
+   "cec22_f9|20": 180.78127167774664,
+   "cec22_f12|10": 159.3687336378207,
+   "cec22_f12|20": 235.42639251908167
+  },
+  "rank_all": [
+   "ForcedMoves",
+   "FPB",
+   "FAIWPSO",
+   "APSO",
+   "LDIW",
+   "CLPSO",
+   "AMS-PSO",
+   "ELPSO-C"
+  ],
+  "rank_without": [
+   "ForcedMoves",
+   "FPB",
+   "APSO",
+   "FAIWPSO",
+   "LDIW",
+   "CLPSO",
+   "AMS-PSO",
+   "ELPSO-C"
+  ],
+  "spearman": 0.9750000000000001,
+  "cochran_without": [
+   888.0093994778068,
+   7,
+   1.8644397993302525e-187,
+   -186.7294516349579
+  ],
+  "fpb_ldiw_without": {
+   "only_a": 148,
+   "only_b": 17,
+   "both": 60,
+   "p": 2.8764829253722587e-27
+  },
+  "fpb_ldiw_all": {
+   "only_a": 169,
+   "only_b": 31,
+   "both": 85,
+   "p": 3.413490545945216e-24
+  },
+  "runs_without": 4800
+ },
+ "control": {
+  "classic": {
+   "counts": {
+    "FPB": {
+     "premature": 138,
+     "right": 61,
+     "active": 36,
+     "other": 5
+    },
+    "LDIW-c1.49": {
+     "premature": 136,
+     "right": 65,
+     "active": 32,
+     "other": 7
+    },
+    "LDIW": {
+     "premature": 87,
+     "right": 64,
+     "active": 85,
+     "other": 4
+    }
+   },
+   "inertia_FPB_vs_ctl": {
+    "only_a": 20,
+    "only_b": 18,
+    "both": 118,
+    "p": 0.8714146793645341
+   },
+   "accel_ctl_vs_LDIW": {
+    "only_a": 58,
+    "only_b": 9,
+    "both": 78,
+    "p": 6.811497890247055e-10
+   },
+   "inertia_right": {
+    "only_a": 2,
+    "only_b": 6,
+    "both": 59,
+    "p": 0.2890625
+   },
+   "accel_right": {
+    "only_a": 5,
+    "only_b": 4,
+    "both": 60,
+    "p": 1.0
+   },
+   "err_FPB_vs_ctl": {
+    "a_better": 89,
+    "b_better": 126,
+    "ties": 25,
+    "p_sign": 0.01389331645746352
+   },
+   "err_ctl_vs_LDIW": {
+    "a_better": 154,
+    "b_better": 82,
+    "ties": 4,
+    "p_sign": 3.222981915097656e-06
+   },
+   "by_function": {
+    "schwefel": {
+     "FPB": {
+      "premature": 27,
+      "right": 0,
+      "active": 33,
+      "other": 0
+     },
+     "LDIW-c1.49": {
+      "premature": 30,
+      "right": 0,
+      "active": 30,
+      "other": 0
+     },
+     "LDIW": {
+      "premature": 29,
+      "right": 0,
+      "active": 31,
+      "other": 0
+     }
+    },
+    "rastrigin": {
+     "FPB": {
+      "premature": 58,
+      "right": 0,
+      "active": 0,
+      "other": 2
+     },
+     "LDIW-c1.49": {
+      "premature": 58,
+      "right": 0,
+      "active": 0,
+      "other": 2
+     },
+     "LDIW": {
+      "premature": 55,
+      "right": 0,
+      "active": 3,
+      "other": 2
+     }
+    },
+    "ackley": {
+     "FPB": {
+      "premature": 1,
+      "right": 59,
+      "active": 0,
+      "other": 0
+     },
+     "LDIW-c1.49": {
+      "premature": 0,
+      "right": 60,
+      "active": 0,
+      "other": 0
+     },
+     "LDIW": {
+      "premature": 0,
+      "right": 60,
+      "active": 0,
+      "other": 0
+     }
+    },
+    "griewank": {
+     "FPB": {
+      "premature": 52,
+      "right": 2,
+      "active": 3,
+      "other": 3
+     },
+     "LDIW-c1.49": {
+      "premature": 48,
+      "right": 5,
+      "active": 2,
+      "other": 5
+     },
+     "LDIW": {
+      "premature": 3,
+      "right": 4,
+      "active": 51,
+      "other": 2
+     }
+    }
+   }
+  },
+  "classic_d7": {
+   "counts": {
+    "FPB": {
+     "premature": 67,
+     "right": 32,
+     "active": 8,
+     "other": 13
+    },
+    "LDIW-c1.49": {
+     "premature": 64,
+     "right": 32,
+     "active": 8,
+     "other": 16
+    },
+    "LDIW": {
+     "premature": 34,
+     "right": 44,
+     "active": 36,
+     "other": 6
+    }
+   },
+   "inertia_FPB_vs_ctl": {
+    "only_a": 18,
+    "only_b": 15,
+    "both": 49,
+    "p": 0.7283324808813632
+   },
+   "accel_ctl_vs_LDIW": {
+    "only_a": 34,
+    "only_b": 4,
+    "both": 30,
+    "p": 6.038535502739251e-07
+   },
+   "inertia_right": {
+    "only_a": 3,
+    "only_b": 3,
+    "both": 29,
+    "p": 1.0
+   },
+   "accel_right": {
+    "only_a": 1,
+    "only_b": 13,
+    "both": 31,
+    "p": 0.0018310546875
+   },
+   "err_FPB_vs_ctl": {
+    "a_better": 25,
+    "b_better": 61,
+    "ties": 34,
+    "p_sign": 0.00013037942991199537
+   },
+   "err_ctl_vs_LDIW": {
+    "a_better": 32,
+    "b_better": 45,
+    "ties": 43,
+    "p_sign": 0.17106097355391153
+   },
+   "by_function": {
+    "schwefel": {
+     "FPB": {
+      "premature": 28,
+      "right": 0,
+      "active": 2,
+      "other": 0
+     },
+     "LDIW-c1.49": {
+      "premature": 29,
+      "right": 0,
+      "active": 1,
+      "other": 0
+     },
+     "LDIW": {
+      "premature": 29,
+      "right": 0,
+      "active": 1,
+      "other": 0
+     }
+    },
+    "rastrigin": {
+     "FPB": {
+      "premature": 24,
+      "right": 2,
+      "active": 1,
+      "other": 3
+     },
+     "LDIW-c1.49": {
+      "premature": 16,
+      "right": 3,
+      "active": 4,
+      "other": 7
+     },
+     "LDIW": {
+      "premature": 3,
+      "right": 14,
+      "active": 8,
+      "other": 5
+     }
+    },
+    "ackley": {
+     "FPB": {
+      "premature": 0,
+      "right": 30,
+      "active": 0,
+      "other": 0
+     },
+     "LDIW-c1.49": {
+      "premature": 0,
+      "right": 29,
+      "active": 0,
+      "other": 1
+     },
+     "LDIW": {
+      "premature": 0,
+      "right": 30,
+      "active": 0,
+      "other": 0
+     }
+    },
+    "griewank": {
+     "FPB": {
+      "premature": 15,
+      "right": 0,
+      "active": 5,
+      "other": 10
+     },
+     "LDIW-c1.49": {
+      "premature": 19,
+      "right": 0,
+      "active": 3,
+      "other": 8
+     },
+     "LDIW": {
+      "premature": 2,
+      "right": 0,
+      "active": 27,
+      "other": 1
+     }
+    }
+   }
+  },
+  "cec": {
+   "counts": {
+    "FPB": {
+     "premature": 254,
+     "right": 126,
+     "active": 243,
+     "other": 97
+    },
+    "LDIW-c1.49": {
+     "premature": 295,
+     "right": 128,
+     "active": 194,
+     "other": 103
+    },
+    "LDIW": {
+     "premature": 116,
+     "right": 155,
+     "active": 365,
+     "other": 84
+    }
+   },
+   "inertia_FPB_vs_ctl": {
+    "only_a": 90,
+    "only_b": 131,
+    "both": 164,
+    "p": 0.00699472939295212
+   },
+   "accel_ctl_vs_LDIW": {
+    "only_a": 208,
+    "only_b": 29,
+    "both": 87,
+    "p": 1.4682098066688417e-34
+   },
+   "inertia_right": {
+    "only_a": 32,
+    "only_b": 34,
+    "both": 94,
+    "p": 0.9021585000966994
+   },
+   "accel_right": {
+    "only_a": 17,
+    "only_b": 44,
+    "both": 111,
+    "p": 0.0007299045109347685
+   },
+   "err_FPB_vs_ctl": {
+    "a_better": 246,
+    "b_better": 332,
+    "ties": 142,
+    "p_sign": 0.0003979464478466875
+   },
+   "err_ctl_vs_LDIW": {
+    "a_better": 278,
+    "b_better": 312,
+    "ties": 130,
+    "p_sign": 0.17422563618159828
+   },
+   "by_function": {
+    "cec22_f1": {
+     "FPB": {
+      "premature": 0,
+      "right": 60,
+      "active": 0,
+      "other": 0
+     },
+     "LDIW-c1.49": {
+      "premature": 0,
+      "right": 60,
+      "active": 0,
+      "other": 0
+     },
+     "LDIW": {
+      "premature": 0,
+      "right": 60,
+      "active": 0,
+      "other": 0
+     }
+    },
+    "cec22_f2": {
+     "FPB": {
+      "premature": 22,
+      "right": 27,
+      "active": 0,
+      "other": 11
+     },
+     "LDIW-c1.49": {
+      "premature": 29,
+      "right": 13,
+      "active": 6,
+      "other": 12
+     },
+     "LDIW": {
+      "premature": 9,
+      "right": 19,
+      "active": 24,
+      "other": 8
+     }
+    },
+    "cec22_f3": {
+     "FPB": {
+      "premature": 20,
+      "right": 12,
+      "active": 27,
+      "other": 1
+     },
+     "LDIW-c1.49": {
+      "premature": 24,
+      "right": 21,
+      "active": 12,
+      "other": 3
+     },
+     "LDIW": {
+      "premature": 0,
+      "right": 30,
+      "active": 30,
+      "other": 0
+     }
+    },
+    "cec22_f4": {
+     "FPB": {
+      "premature": 48,
+      "right": 0,
+      "active": 12,
+      "other": 0
+     },
+     "LDIW-c1.49": {
+      "premature": 34,
+      "right": 0,
+      "active": 26,
+      "other": 0
+     },
+     "LDIW": {
+      "premature": 28,
+      "right": 0,
+      "active": 32,
+      "other": 0
+     }
+    },
+    "cec22_f5": {
+     "FPB": {
+      "premature": 20,
+      "right": 9,
+      "active": 31,
+      "other": 0
+     },
+     "LDIW-c1.49": {
+      "premature": 19,
+      "right": 15,
+      "active": 22,
+      "other": 4
+     },
+     "LDIW": {
+      "premature": 4,
+      "right": 20,
+      "active": 34,
+      "other": 2
+     }
+    },
+    "cec22_f6": {
+     "FPB": {
+      "premature": 0,
+      "right": 0,
+      "active": 59,
+      "other": 1
+     },
+     "LDIW-c1.49": {
+      "premature": 1,
+      "right": 0,
+      "active": 48,
+      "other": 11
+     },
+     "LDIW": {
+      "premature": 0,
+      "right": 0,
+      "active": 60,
+      "other": 0
+     }
+    },
+    "cec22_f7": {
+     "FPB": {
+      "premature": 23,
+      "right": 0,
+      "active": 37,
+      "other": 0
+     },
+     "LDIW-c1.49": {
+      "premature": 40,
+      "right": 0,
+      "active": 18,
+      "other": 2
+     },
+     "LDIW": {
+      "premature": 2,
+      "right": 0,
+      "active": 58,
+      "other": 0
+     }
+    },
+    "cec22_f8": {
+     "FPB": {
+      "premature": 5,
+      "right": 0,
+      "active": 48,
+      "other": 7
+     },
+     "LDIW-c1.49": {
+      "premature": 23,
+      "right": 0,
+      "active": 36,
+      "other": 1
+     },
+     "LDIW": {
+      "premature": 0,
+      "right": 0,
+      "active": 60,
+      "other": 0
+     }
+    },
+    "cec22_f9": {
+     "FPB": {
+      "premature": 28,
+      "right": 0,
+      "active": 0,
+      "other": 32
+     },
+     "LDIW-c1.49": {
+      "premature": 32,
+      "right": 0,
+      "active": 0,
+      "other": 28
+     },
+     "LDIW": {
+      "premature": 35,
+      "right": 0,
+      "active": 0,
+      "other": 25
+     }
+    },
+    "cec22_f10": {
+     "FPB": {
+      "premature": 36,
+      "right": 0,
+      "active": 21,
+      "other": 3
+     },
+     "LDIW-c1.49": {
+      "premature": 38,
+      "right": 0,
+      "active": 21,
+      "other": 1
+     },
+     "LDIW": {
+      "premature": 27,
+      "right": 0,
+      "active": 31,
+      "other": 2
+     }
+    },
+    "cec22_f11": {
+     "FPB": {
+      "premature": 34,
+      "right": 18,
+      "active": 0,
+      "other": 8
+     },
+     "LDIW-c1.49": {
+      "premature": 36,
+      "right": 19,
+      "active": 0,
+      "other": 5
+     },
+     "LDIW": {
+      "premature": 7,
+      "right": 26,
+      "active": 20,
+      "other": 7
+     }
+    },
+    "cec22_f12": {
+     "FPB": {
+      "premature": 18,
+      "right": 0,
+      "active": 8,
+      "other": 34
+     },
+     "LDIW-c1.49": {
+      "premature": 19,
+      "right": 0,
+      "active": 5,
+      "other": 36
+     },
+     "LDIW": {
+      "premature": 4,
+      "right": 0,
+      "active": 16,
+      "other": 40
+     }
+    }
+   }
+  }
+ }
+}

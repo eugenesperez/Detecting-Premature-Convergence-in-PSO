@@ -1,0 +1,9 @@
+﻿Variant,Premature (of 240),Optimum's basin (of 240),"Premature, CEC 2022 (of 840)"
+LDIW,87,64,116
+FPB,138,61,254
+CLPSO,0,132,0
+APSO,65,79,199
+Forced moves,145,58,310
+ELPSO-C,0,64,0
+FAIWPSO,8,136,212
+AMS-PSO,0,31,0

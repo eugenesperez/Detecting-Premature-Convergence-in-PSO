@@ -1,0 +1,10 @@
+﻿Quantity,Classic,CEC 2022 and controls
+Runs,"1,920","6,720"
+Premature,443 (23%),"1,091 (16%)"
+"Wrong basin, still active",782 (41%),"3,622 (54%)"
+Optimum's basin,625 (33%),"1,755 (26%)"
+Pooled AUC of R_Φ / s,0.84 / 0.50,0.89 / 0.51
+"Within-variant AUCs (diversity, speed)",0.39–0.76,0.79–0.85
+R_Φ < 1/√D: median crossing iteration,11,10
+Low diversity alone: false alarms / before stall,55% / 54%,47% / 23%
+Joint rule: false alarms / before stall,31% / 6%,22% / 2%

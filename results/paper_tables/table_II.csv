@@ -1,0 +1,10 @@
+﻿Variant,Parameters,Adaptation or intervention
+LDIW,"ω 0.9 → 0.4, c1 = c2 = 2.0",Inertia schedule
+FPB,"ω = 0.729, c1 = c2 = 1.49445",None
+CLPSO,"ω 0.9 → 0.4, c = 1.49445",Per-dimension exemplars
+APSO,"Adaptive ω, c1, c2 ∈ [1.5, 2.5]","State estimation, elitist learning"
+Forced moves,"FPB coefficients, δ = 10⁻⁷",Random velocities at low potential
+ELPSO-C,"ω = 0.7, c1 = c2 = 1.5","Leader mutation, velocity re-draws"
+FAIWPSO,"Per-particle ω, c1 2.5 → 0.5, c2 0.5 → 2.5","Fitness-based inertia, mutation"
+AMS-PSO,"ω ∈ {0.9, 0.7, 0.4}, c1 = c2 = 2.0","Strategy by rank, re-initialization"
+LDIW-c (control),"ω 0.9 → 0.4, c1 = c2 = 1.49445",Inertia schedule

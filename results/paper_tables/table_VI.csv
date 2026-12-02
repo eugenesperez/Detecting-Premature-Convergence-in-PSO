@@ -1,0 +1,7 @@
+﻿Alarm,False alarms,Median alarm iteration,Before the stall
+R_Φ < 0.1,77%,28,91%
+R_Φ < 0.01,55%,115,54%
+R_Φ < 10⁻³,44%,237,22%
+Mean speed < 0.01,60%,182,31%
+Stagnation s = 1,100%,303,44%
+Joint rule,31%,414,6%

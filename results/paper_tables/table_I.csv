@@ -1,0 +1,7 @@
+﻿Check,Test
+E1 Collapsed,R_Φ(T) < 0.01
+E2 Still,Mean of S̄ over the last 10 iterations < 0.01
+E3 Not improving,Relative gain of f(g) over the last 100 iterations < 10⁻⁶
+E4 Basin bottom,Relative gain of a bounded L-BFGS-B search from g < 10⁻⁶
+E5 Wrong basin,Locally refined error f − f* > 10⁻⁴
+E6 No practical gain,"Refined error after 199,800 more evaluations ≥ 0.999 × refined error at T"

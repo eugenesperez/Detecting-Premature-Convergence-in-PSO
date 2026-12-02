@@ -1,0 +1,29 @@
+# raw run files (several GB when the full grid is run) and unfinished runs
+results/runs/
+*.part.npz
+*.npz
+
+# created by run_all.py when it runs
+results/checkpoints.json
+results/run_all.log
+results_published/
+
+# Linux build of the CEC 2022 code (see README)
+cec2022_official/cec22.so
+cec2022_official/stub/
+
+# generated documents and archives
+supplement.docx
+*.zip
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
