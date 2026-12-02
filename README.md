@@ -12,8 +12,9 @@ compiled unchanged into `cec2022_official/cec22.dll` (Windows, 64-bit). On other
 
 ## Running on Google Colab or Linux
 
+[Open the notebook in Google Colab](https://colab.research.google.com/github/eugenesperez/Detecting-Premature-Convergence-in-PSO/blob/main/PSO_Premature_Convergence_Colab.ipynb).
 `PSO_Premature_Convergence_Colab.ipynb` runs the whole experiment on Google Colab: it mounts Google Drive,
-installs NumPy 1.26.4 and SciPy 1.14.1, builds the CEC 2022 code for Linux, runs the grid (resumable; finished
+downloads this repository into it, installs NumPy 1.26.4 and SciPy 1.14.1, builds the CEC 2022 code for Linux, runs the grid (resumable; finished
 runs are skipped) and recomputes and compares the results. On any Linux machine the CEC 2022 library is built with
 
 ```
