@@ -27,11 +27,10 @@ g++ -shared -fPIC -O2 -fno-fast-math -Istub -o cec22.so wrapper.cpp cec22_test_f
 values from the Windows build for checking a new build.
 
 The results in `results/` and in the paper come from a full run of `run_all.py` on Google Colab (Linux, Python 3.13,
-NumPy 1.26.4, SciPy 1.14.1, 30 Nov 2026); its log is `results/colab_run_all.log`. An earlier run of the same code
-on Windows is kept in `results_windows/`. The two platforms' math libraries round differently in the last digits,
-and PSO amplifies such differences, so 11 of 1,920 classic runs and 66 of 6,720 CEC 2022 runs ended with a
-different label (for example 444 vs 443 premature classic runs); no conclusion changed. Runs repeat bit for bit on
-the same platform and library versions.
+NumPy 1.26.4, SciPy 1.14.1, 30 Nov 2026); its log is `results/colab_run_all.log`. Runs repeat bit for bit on the
+same platform and library versions. Other platforms' math libraries round differently in the last digits, and PSO
+amplifies such differences, so a rerun elsewhere can change the labels of a few runs; `paper_results.py` lists every
+table value that differs.
 
 ## Files
 
@@ -53,8 +52,6 @@ the same platform and library versions.
 | `paper_results.py` | rebuilds Tables I-IX and Figs. 1-4 of the paper from the result files and compares two result folders |
 | `PSO_Premature_Convergence_Colab.ipynb` | Google Colab notebook: shows the paper's tables and figures, runs the experiment, recomputes and compares |
 | `results/` | results of the Colab run reported in the paper: per-run labels (`labels*.csv`), all summary files, the paper's tables (`paper_tables/`) and figures (`paper_figures/`), and the run log |
-| `results_windows/` | the same files from an earlier run on Windows (see above) |
-
 ## Reproducing the runs
 
 `python run_all.py` runs every stage below and every analysis in order, with checkpoints: finished runs are skipped,
